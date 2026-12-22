@@ -1,6 +1,8 @@
 # hawkes-lab
 
-Exact **O(N) multivariate Hawkes**, convex **multi-scale sum-of-exponentials Hawkes**, FFT-detected **harmonic non-homogeneous Poisson**, and continuous-time **Neural Hawkes** (Mei & Eisner style) benchmarked across four distinct temporal point-process regimes—with analytical gradients, Ogata modified thinning simulation, time-rescaling Kolmogorov–Smirnov diagnostics, and explicit failure modes.
+**Models events that trigger more events, like trades or aftershocks, and shows when those models mislead.**
+
+A Hawkes process estimates how much each event raises the chance of the next one. This project builds several versions from scratch and tests them on four kinds of simulated data. The main warning is about daily rhythms. If events cluster in the daytime, the model can report links that don't exist and still pass the usual goodness-of-fit test.
 
 ![Branching recovery vs seasonal confounding trap](assets/intensity_and_graph.png)
 
